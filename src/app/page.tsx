@@ -96,7 +96,7 @@ const GameOverDialog = ({
         <AlertDialogTitle className="text-3xl text-center">Game Over</AlertDialogTitle>
         <AlertDialogDescription className="text-center text-xl text-foreground/80 pt-4">
           Your final score is:
-          <p className="text-5xl font-bold text-primary-foreground pt-2">{score}</p>
+          <div className="text-5xl font-bold text-primary-foreground pt-2">{score}</div>
         </AlertDialogDescription>
       </AlertDialogHeader>
       <AlertDialogFooter>
